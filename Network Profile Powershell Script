@@ -1,0 +1,3 @@
+Set-NetConnectionProfile -NetworkCategory Private
+Get-NetConnectionProfile
+pause
