@@ -12,9 +12,9 @@ DHCP: Have the server's static address set outside of the clients' dhcp scope.
 
 Shared drive: A folder that is shared on the network that allows accounts on all machines to edit for now.
 
-Web Server: For now I have a static HTML page hosted that is accessed through typing the host server IP address. Hopefully eventually allowing DNS to direct to the webpage through a name. 
+Web Server: For now I have a static HTML page hosted that is accessed through typing the host server IP address. Planned - eventually allowing DNS to direct to the webpage through a name. Also a more interactive web page (maybe a dashboard to manage more stuff)
 
-Planned: DNS and DA
+Planned: DNS and DA, script to look at network logs
 
 Windows 10 Client: 
 Under local accounts for now
