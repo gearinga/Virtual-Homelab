@@ -38,3 +38,4 @@ Documenting the design, configuration, and troubleshooting of an isolated Window
 - [ ] Install **Active Directory Domain Services (AD DS)** and **DNS Server** on `DC01`
 - [ ] Authorize DHCP in Active Directory, join Windows 10 clients to the domain, and transition IIS URLs from IP addresses to DNS hostnames
 - [ ] Develop PowerShell scripts for automated network/IIS log parsing and build an interactive lab management dashboard
+- [ ] Explore EXSI hosting
