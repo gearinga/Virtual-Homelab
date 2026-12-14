@@ -22,9 +22,9 @@ Documenting the design, configuration, and troubleshooting of an isolated Window
 
 * **Network Profile & Firewall (`scripts/Set-PrivateNetwork.ps1`):** Configured Windows Server 2022 (`DC01`) and Windows 10 (`Win10-Client1`) interfaces on the `192.168.50.0/24` `vSwitch` as `Private` networks to permit bidirectional ICMP (`ping`) and SMB traffic.
 * **DHCP Server:** Configured an IPv4 scope (`192.168.50.100-200`) on `DC01` with its static server IP (`192.168.50.10`) excluded and assigned via Option `003 Router` so Windows 10 Network Location Awareness (NLA) classifies `vSwitch` as an identifiable network.
-* **SMB File Share (`\\192.168.50.10\LabShare`):** Installed the **File Server** role service and provisioned a shared folder via Server Manager using single-layer NTFS `Modify` permissions.
+* **SMB File Share (`\\192.168.50.10\Test Share`):** Installed the **File Server** role service and provisioned a shared folder via Server Manager using single-layer NTFS `Modify` permissions.
 * **IIS Web Server (`web/index.html`):** Hosted a static HTML intranet page accessible from Windows 10 clients via `http://192.168.50.10`.
-* **Packet Capture & Traffic Verification (`scripts/Capture-HttpTrace.ps1`):** Built a PowerShell wrapper around `pktmon` to filter `TCP 80` traffic across `vSwitch`, strip driver-stack and component clutter, and verify TCP three-way handshakes alongside cleartext HTTP requests.
+* **Packet Capture & Traffic Verification (`scripts/Packet_Capture_Script.ps1`):** Built PowerShell scripts around `pktmon` to filter `TCP 80` traffic across `vSwitch`, strip driver-stack and component clutter, and verify TCP three-way handshakes alongside cleartext HTTP requests.
 
 ---
 
